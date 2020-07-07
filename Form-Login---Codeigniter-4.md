@@ -97,9 +97,17 @@ Login
 ![7](https://user-images.githubusercontent.com/62318676/86782563-696c9e00-c089-11ea-816b-8ab14e082c93.png)
 
 Register
-![7 1](https://user-images.githubusercontent.com/62318676/86782569-6b366180-c089-11ea-8fd0-ccbb28e245ae.png
+![7 1](https://user-images.githubusercontent.com/62318676/86782569-6b366180-c089-11ea-8fd0-ccbb28e245ae.png)
 
+Buka folder public/template/pages kemudian pilih => auth-login.html  
 
+![8](https://user-images.githubusercontent.com/62318676/86783599-ba30c680-c08a-11ea-9008-f65ebf479dec.png)
+
+Copy semua data yang ada di => auth-login.html, kemudian paste di app/Config/Views login.php . Seperti berikut ini, lalu copy dari line 1 – 18.
+
+![9](https://user-images.githubusercontent.com/62318676/86783813-f95f1780-c08a-11ea-9c9c-5f5fed71e35a.png)
+
+![9 1](https://user-images.githubusercontent.com/62318676/86783822-fb28db00-c08a-11ea-8d38-950f824fd6b5.png)
 
 
 
