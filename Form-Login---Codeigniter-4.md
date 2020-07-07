@@ -173,5 +173,10 @@ Setelah data di copy, kita akan menghapus bagian header dan footer. Karena bagia
 ![22 2](https://user-images.githubusercontent.com/62318676/86790725-ec462680-c092-11ea-9af5-db7c767acd44.png)
 
 
+Buka folder Controllers kemudian tambahkan code berikut pada file User.php. Penambahan method ini berfungsi agar dapat menampilkan menu register
 
+![26](https://user-images.githubusercontent.com/62318676/86791328-9faf1b00-c093-11ea-8ba5-54232c9ba976.png)
 
+Setelah selesai kita coba mengaksenya dengan localhost/praktik/public/user/register .php , nanti akan muncul tampilan seperti berikut ini. Jika tampilannya tidak sesuai bisa diatur sesuai dengan keinginan kita di folder app/config/Views/register.php .
+
+![26 1](https://user-images.githubusercontent.com/62318676/86791337-a178de80-c093-11ea-9761-c548bfa2b66f.png)
