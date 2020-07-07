@@ -140,3 +140,8 @@ Sekarang kembali lagi kedalam folder Controllers/User.php => fungsi code disini 
 ![15](https://user-images.githubusercontent.com/62318676/86785859-7095ab00-c08d-11ea-8f09-404ce11e709a.png)
 
 ![15 1](https://user-images.githubusercontent.com/62318676/86786092-c8ccad00-c08d-11ea-85e4-b179b96e1099.png)
+
+Kemudian buka folder Config dan pilih file Router.php. Ubah file pada line ke 19 dan 33 { dari Home menjadi User } disini penggantian Controllers dilakukan karena fungsi tampil sudah dibuat didalam file User.php
+
+![16](https://user-images.githubusercontent.com/62318676/86787930-cec38d80-c08f-11ea-827a-db9a6f033f22.png)
+
