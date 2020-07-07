@@ -43,3 +43,10 @@ Klik folder SistemLogin kemudian pilih folder app, pilih lagi folder Config. Lal
 
 ![2](https://user-images.githubusercontent.com/62318676/86780116-93709100-c086-11ea-94d9-ff05a6d36a6c.png)
 
+Setelah itu masih di folder Config, pilih database.php . Lalu akan muncul tampilan seperti berikut ini, nah disini kita isi beberapa data 
+1. username = ‘root’ 
+2. database=’sistem_login’ 
+Seperti berikut ini :
+
+![3](https://user-images.githubusercontent.com/62318676/86780346-dd597700-c086-11ea-9684-ec09f510101f.png)
+
