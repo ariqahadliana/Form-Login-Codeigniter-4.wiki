@@ -121,5 +121,8 @@ Lalu Copy dari line 76 - 92, buka file footer dan paste codenya ke dalam file fo
 
 ![11 1](https://user-images.githubusercontent.com/62318676/86784667-fb75a600-c08b-11ea-8481-d0f76988f59d.png)
 
+Selanjutnya buka folder Controllers kemudian buat file => User.php fungsi file ini yaitu sebagai controllers .
 
+![12](https://user-images.githubusercontent.com/62318676/86784937-4bed0380-c08c-11ea-8c4c-565b7bc880ae.png)
 
+![12 1](https://user-images.githubusercontent.com/62318676/86784923-47c0e600-c08c-11ea-9a67-a555a5f538ea.png)
