@@ -13,5 +13,25 @@ Kemudian mengetes framework menggunakan perintah  localhost/SistemLogin/ untuk m
 ![2 2](https://user-images.githubusercontent.com/62318676/86754222-eccac700-c06a-11ea-9cc7-edda9bfaae94.png)
 
 
+Selanjutnya kita mempersiapkan database. Kita buat database dengan nama sistem_login Kemudian kita buat juga tabel dengan nama user.
 
+Input variabel apa saja yang diperlukan nanti dalam proses pembuatan login form. 
+1. firstname, 
+2. lastname, 
+3. email(primarykey), 
+4.password, 
+5. date_created, 
+6. date_update 
+lalu isi seperti berikut ini :
+
+![DATABASE](https://user-images.githubusercontent.com/62318676/86779203-7d160580-c085-11ea-922a-8783dd7555b2.png)
+
+Buka teks editor, disini saya menggunakan visual studio code. Kemudian buka folder SistemLogin tadi hingga muncul di bagian kiri folder SistemLogin seperti berikut ini :
+
+<img width="77" alt="1" src="https://user-images.githubusercontent.com/62318676/86779797-2826bf00-c086-11ea-9eda-538f370642d8.PNG">
+
+Klik folder SistemLogin kemudian pilih folder app, pilih lagi folder Config. Lalu buka App.php hingga muncul seperti berikut ini. Jika sudah pilih line 24, kemudian ubah yang ada di (“”). Scroll kebawah kemudian di line 36 hapus index.html . Jadi nanti isinya kosong menjadi seperti yang ada di gambar berikut ini :
+
+
+![2](https://user-images.githubusercontent.com/62318676/86780116-93709100-c086-11ea-94d9-ff05a6d36a6c.png)
 
