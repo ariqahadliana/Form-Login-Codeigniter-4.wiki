@@ -50,3 +50,13 @@ Seperti berikut ini :
 
 ![3](https://user-images.githubusercontent.com/62318676/86780346-dd597700-c086-11ea-9684-ec09f510101f.png)
 
+Kemudian pilih file yang bernama env. Lalu rename file tersebut menjadi { .env } seperti contoh di gambar berikut ini :
+
+![4](https://user-images.githubusercontent.com/62318676/86781085-a768c280-c087-11ea-86af-65bb699b4a6f.png)
+
+![4 1](https://user-images.githubusercontent.com/62318676/86781077-a46dd200-c087-11ea-9164-2fc07ac96296.png)
+
+![4 2](https://user-images.githubusercontent.com/62318676/86781080-a6379580-c087-11ea-8484-19865d1b7507.png)
+
+
+
