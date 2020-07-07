@@ -126,3 +126,11 @@ Selanjutnya buka folder Controllers kemudian buat file => User.php fungsi file i
 ![12](https://user-images.githubusercontent.com/62318676/86784937-4bed0380-c08c-11ea-8c4c-565b7bc880ae.png)
 
 ![12 1](https://user-images.githubusercontent.com/62318676/86784923-47c0e600-c08c-11ea-9a67-a555a5f538ea.png)
+
+Lalu pindah ke folder Views/templates/content.php . Isi code seperti berikut ini di dalam file content.php :
+
+![13](https://user-images.githubusercontent.com/62318676/86785452-d6cdfe00-c08c-11ea-9bd6-71d9028aef7d.png)
+
+Kemudian pindah ke file => wrapper.php , tambahkanlah code seperti berikut ini :
+
+![14](https://user-images.githubusercontent.com/62318676/86785458-d9305800-c08c-11ea-8823-b3fa15bce532.png)
