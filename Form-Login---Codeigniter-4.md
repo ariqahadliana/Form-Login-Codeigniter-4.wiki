@@ -181,7 +181,7 @@ Setelah selesai kita coba mengaksenya dengan localhost/praktik/public/user/regis
 
 ![26 1](https://user-images.githubusercontent.com/62318676/86791337-a178de80-c093-11ea-9761-c548bfa2b66f.png)
 
-selanjutnya buat fungsi register
+**Selanjutnya buat fungsi register**
 
 ![27](https://user-images.githubusercontent.com/62318676/86793194-6bd4f500-c095-11ea-9256-698125d1411e.png)
 
@@ -193,5 +193,14 @@ Kemudian membuat file baru => M_User
 
 ![28 3](https://user-images.githubusercontent.com/62318676/86793390-9aeb6680-c095-11ea-9b59-1cd797bf6c15.png)
 
-selanjutnya buat validasi loginnya
+**Kelanjutnya buat validasi loginnya**
+
+<img width="960" alt="29" src="https://user-images.githubusercontent.com/62318676/86794224-7479fb00-c096-11ea-9f2c-aa77522cc42f.PNG">
+
+kemudian buat konekksi.php di dalam folder 
+
+<img width="960" alt="30" src="https://user-images.githubusercontent.com/62318676/86794546-d89cbf00-c096-11ea-8d5c-fb252409cc33.PNG">
+
+<img width="960" alt="30 1" src="https://user-images.githubusercontent.com/62318676/86794539-d6d2fb80-c096-11ea-975b-4d24635b4cf3.PNG">
+
 
