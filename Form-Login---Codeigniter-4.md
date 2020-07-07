@@ -193,6 +193,19 @@ Kemudian membuat file baru => M_User
 
 ![28 3](https://user-images.githubusercontent.com/62318676/86793390-9aeb6680-c095-11ea-9b59-1cd797bf6c15.png)
 
+
+Kemudian mencoba mengisi resigtrasi :
+
+![31](https://user-images.githubusercontent.com/62318676/86795104-6d072180-c097-11ea-9038-92e6f4cd09c6.png)
+
+![31 1](https://user-images.githubusercontent.com/62318676/86795114-6f697b80-c097-11ea-9d44-3b23bc4628fd.png)
+
+kemudian memberikan alert :
+
+![32](https://user-images.githubusercontent.com/62318676/86795444-c53e2380-c097-11ea-9a81-93f6748edc3f.png)
+
+![32 1](https://user-images.githubusercontent.com/62318676/86795437-c2dbc980-c097-11ea-9fd5-ff5f1d92b11b.png)
+
 **Kelanjutnya buat validasi loginnya**
 
 <img width="960" alt="29" src="https://user-images.githubusercontent.com/62318676/86794224-7479fb00-c096-11ea-9f2c-aa77522cc42f.PNG">
