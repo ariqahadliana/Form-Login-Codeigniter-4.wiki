@@ -134,3 +134,9 @@ Lalu pindah ke folder Views/templates/content.php . Isi code seperti berikut ini
 Kemudian pindah ke file => wrapper.php , tambahkanlah code seperti berikut ini :
 
 ![14](https://user-images.githubusercontent.com/62318676/86785458-d9305800-c08c-11ea-8823-b3fa15bce532.png)
+
+Sekarang kembali lagi kedalam folder Controllers/User.php => fungsi code disini merupakan untuk mengatur data yang akan tampil, tambahkanlah code seperti berikut ini :
+
+![15](https://user-images.githubusercontent.com/62318676/86785859-7095ab00-c08d-11ea-8f09-404ce11e709a.png)
+
+![15 1](https://user-images.githubusercontent.com/62318676/86786092-c8ccad00-c08d-11ea-85e4-b179b96e1099.png)
