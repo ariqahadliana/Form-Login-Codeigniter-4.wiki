@@ -58,5 +58,14 @@ Kemudian pilih file yang bernama env. Lalu rename file tersebut menjadi { .env }
 
 ![4 2](https://user-images.githubusercontent.com/62318676/86781080-a6379580-c087-11ea-8484-19865d1b7507.png)
 
+Pada line 17 kita mengubah data menjadi => CI_ENVIRONMENT = development 
+
+Kita buat folder baru di dalam folder public. Folder baru tersebut diberi nama => template  dimana di fodler ini nantinya akan berisi template login form.
+
+![5](https://user-images.githubusercontent.com/62318676/86781712-6a510000-c088-11ea-9f89-97855e4f9601.png)
+
+Setelah selesai membuat folder template, download template login form bebas ( disini saya menggunakan stisla ). Kemudian pindahkan seluruh file ke dalam folder (template), seperti berikut ini :
+
+![5 1](https://user-images.githubusercontent.com/62318676/86781728-6d4bf080-c088-11ea-8241-7847bfe3f7dc.png)
 
 
