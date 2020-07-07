@@ -145,3 +145,10 @@ Kemudian buka folder Config dan pilih file Router.php. Ubah file pada line ke 19
 
 ![16](https://user-images.githubusercontent.com/62318676/86787930-cec38d80-c08f-11ea-827a-db9a6f033f22.png)
 
+Output :
+![17](https://user-images.githubusercontent.com/62318676/86789017-07b03200-c091-11ea-9f91-684e6de5960c.png)
+
+Kemudian buka file header.php, buat link_url untuk menyesuaikan file yang berada di folder lain seperti pada line 14 dan 15  => base_url('template') ?> maksudnya link url buat menyamakan data yang berada di folder template agar sesuai dengan css ataupun js nya.
+
+![18](https://user-images.githubusercontent.com/62318676/86789241-480fb000-c091-11ea-8c7c-978cd3ef50e0.png)
+
