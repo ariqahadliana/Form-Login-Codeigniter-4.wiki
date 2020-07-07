@@ -3,5 +3,13 @@ Pada tugas ini di tugaskan untuk membuat Form Login dengan menggunakan Codeignit
 
 <img width="365" alt="1 ge" src="https://user-images.githubusercontent.com/62318676/86528070-ec95c480-bece-11ea-88a3-27b618cd80f8.PNG">
 
+![2 2](https://user-images.githubusercontent.com/62318676/86754222-eccac700-c06a-11ea-9cc7-edda9bfaae94.png)
+
 Setelah mengetahui versi php dalam laptop, kemudian extrak file Framework yang sudah di download tadi. Lalu copy ke dalam folder htdoc yang berada di dalam folder Xampp seperti berikut ini :
+
+![3](https://user-images.githubusercontent.com/62318676/86754683-46cb8c80-c06b-11ea-90f5-427e87f4e21d.png)
+
+
+
+
 
