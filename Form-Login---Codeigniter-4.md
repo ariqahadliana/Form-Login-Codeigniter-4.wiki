@@ -152,3 +152,18 @@ Kemudian buka file header.php, buat link_url untuk menyesuaikan file yang berada
 
 ![18](https://user-images.githubusercontent.com/62318676/86789241-480fb000-c091-11ea-8c7c-978cd3ef50e0.png)
 
+link_url untuk menyesuaikan file yang berada di folder lain seperti pada line 12 dan 13 yang diblok biru. => base_url('template') ?> maksudnya link url buat menyamakan data yang berada di folder template agar sesuai dengan css ataupun js nya.
+
+![19](https://user-images.githubusercontent.com/62318676/86789553-a2a90c00-c091-11ea-9641-4c0a58272e8f.png)
+
+![20](https://user-images.githubusercontent.com/62318676/86789725-cf5d2380-c091-11ea-8494-2f315dc46238.png)
+
+Setelah selesai, kita mencoba mengakses localhost:8080 untuk melihat hasil dari codingan login form. Seperti berikut ini tampilannya :
+
+![21](https://user-images.githubusercontent.com/62318676/86790206-56120080-c092-11ea-8288-e205b93fc960.png)
+
+
+
+
+
+
