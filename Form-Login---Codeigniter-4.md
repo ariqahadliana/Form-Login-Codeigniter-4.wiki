@@ -103,12 +103,23 @@ Buka folder public/template/pages kemudian pilih => auth-login.html
 
 ![8](https://user-images.githubusercontent.com/62318676/86783599-ba30c680-c08a-11ea-9008-f65ebf479dec.png)
 
-Copy semua data yang ada di => auth-login.html, kemudian paste di app/Config/Views login.php . Seperti berikut ini, lalu copy dari line 1 – 18.
-
 ![9](https://user-images.githubusercontent.com/62318676/86783813-f95f1780-c08a-11ea-9c9c-5f5fed71e35a.png)
 
 ![9 1](https://user-images.githubusercontent.com/62318676/86783822-fb28db00-c08a-11ea-8d38-950f824fd6b5.png)
 
+Copy semua data yang ada di => auth-login.html, kemudian paste di app/Config/Views login.php . Seperti berikut ini, lalu copy dari line 1 – 18.
+
+![10](https://user-images.githubusercontent.com/62318676/86784266-82764e80-c08b-11ea-851f-3eb0a7d45b24.png)
+
+Kemudian buka file header.php , paste code seperti berikut ini :
+
+![10 1](https://user-images.githubusercontent.com/62318676/86784279-84401200-c08b-11ea-8f4e-b31bf4b43c21.png)
+
+Lalu Copy dari line 76 - 92, buka file footer dan paste codenya ke dalam file footer.php. Seperti berikut ini :
+
+![11](https://user-images.githubusercontent.com/62318676/86784659-f9abe280-c08b-11ea-8596-e5e1fff1d29b.png)
+
+![11 1](https://user-images.githubusercontent.com/62318676/86784667-fb75a600-c08b-11ea-8481-d0f76988f59d.png)
 
 
 
