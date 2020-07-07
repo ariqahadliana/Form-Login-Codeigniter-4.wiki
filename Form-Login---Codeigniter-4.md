@@ -162,7 +162,15 @@ Setelah selesai, kita mencoba mengakses localhost:8080 untuk melihat hasil dari 
 
 ![21](https://user-images.githubusercontent.com/62318676/86790206-56120080-c092-11ea-8288-e205b93fc960.png)
 
+Kemudian kita akan membuat menu register, pertama pilih file => auth-register.html  yang berada di folder Public/pages. Kemudian salin seluruh code dan paste ke dalam file => register  dalam folder app/Views
 
+Setelah data di copy, kita akan menghapus bagian header dan footer. Karena bagian header dan footer tadi sudah dibuat pada file header.php dan footer.php
+
+![22](https://user-images.githubusercontent.com/62318676/86790690-e3edeb80-c092-11ea-8ffa-ce2f1d54ddcd.png)
+
+![22 1](https://user-images.githubusercontent.com/62318676/86790710-e94b3600-c092-11ea-8fef-e6e11d8e5948.png)
+
+![22 2](https://user-images.githubusercontent.com/62318676/86790725-ec462680-c092-11ea-9af5-db7c767acd44.png)
 
 
 
