@@ -12,6 +12,14 @@ Kemudian mengetes framework menggunakan perintah  localhost/SistemLogin/ untuk m
 
 ![2 2](https://user-images.githubusercontent.com/62318676/86754222-eccac700-c06a-11ea-9cc7-edda9bfaae94.png)
 
+Setelah itu masih di folder Config, pilih database.php . Lalu akan muncul tampilan seperti berikut ini, nah disini kita isi beberapa data 
+1. username = ‘root’ 
+2. database = ’sistem_login’ > nama database 
+Seperti berikut ini :
+
+![3](https://user-images.githubusercontent.com/62318676/86780346-dd597700-c086-11ea-9684-ec09f510101f.png)
+
+
 
 Selanjutnya kita mempersiapkan database. Kita buat database dengan nama sistem_login Kemudian kita buat juga tabel dengan nama user.
 
