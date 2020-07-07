@@ -180,3 +180,18 @@ Buka folder Controllers kemudian tambahkan code berikut pada file User.php. Pena
 Setelah selesai kita coba mengaksenya dengan localhost/praktik/public/user/register .php , nanti akan muncul tampilan seperti berikut ini. Jika tampilannya tidak sesuai bisa diatur sesuai dengan keinginan kita di folder app/config/Views/register.php .
 
 ![26 1](https://user-images.githubusercontent.com/62318676/86791337-a178de80-c093-11ea-9761-c548bfa2b66f.png)
+
+selanjutnya buat fungsi register
+
+![27](https://user-images.githubusercontent.com/62318676/86793194-6bd4f500-c095-11ea-9256-698125d1411e.png)
+
+Kemudian membuat file baru => M_User
+
+![28 1](https://user-images.githubusercontent.com/62318676/86793367-958e1c00-c095-11ea-9c66-3aa170f564ce.png)
+
+![28 2](https://user-images.githubusercontent.com/62318676/86793386-99ba3980-c095-11ea-9e2e-c98e90cd4218.png)
+
+![28 3](https://user-images.githubusercontent.com/62318676/86793390-9aeb6680-c095-11ea-9b59-1cd797bf6c15.png)
+
+selanjutnya buat validasi loginnya
+
