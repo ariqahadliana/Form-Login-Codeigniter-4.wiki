@@ -68,4 +68,39 @@ Setelah selesai membuat folder template, download template login form bebas ( di
 
 ![5 1](https://user-images.githubusercontent.com/62318676/86781728-6d4bf080-c088-11ea-8241-7847bfe3f7dc.png)
 
+Kemudian pilih folder Views buatlah folder dengan nama => template  yang dimana disini akan berisi beberapa file. Setelah itu kita buat file didalam folder tersebut 
+1. content.php
+2. footer.php
+3. header.php 
+4. wrapper.php 
+Seperti contoh berikut ini :
+
+![6](https://user-images.githubusercontent.com/62318676/86782282-14c92300-c089-11ea-8527-d51dd206b057.png)
+
+![6 1](https://user-images.githubusercontent.com/62318676/86782291-1692e680-c089-11ea-9997-a62f7ab830a0.png)
+
+content.php
+![6 2](https://user-images.githubusercontent.com/62318676/86782301-185caa00-c089-11ea-8460-3efff77673e5.png)
+
+header.php
+![6 3](https://user-images.githubusercontent.com/62318676/86782311-198dd700-c089-11ea-99bf-b88e72e559b9.png)
+
+footer.php
+![6 4](https://user-images.githubusercontent.com/62318676/86782316-1abf0400-c089-11ea-9bd2-cf18ca35f85c.png)
+
+wrapper.php
+![6 5](https://user-images.githubusercontent.com/62318676/86782318-1b579a80-c089-11ea-804b-ae088e526a46.png)
+
+Kemudian masih di dalam folder Views, kita membuat 2 file baru yaitu login.php dan register.php . Dimana code dalam file ini nantinya akan kita panggil menjadi tampilan awal login form dan register.
+
+Login
+![7](https://user-images.githubusercontent.com/62318676/86782563-696c9e00-c089-11ea-816b-8ab14e082c93.png)
+
+Register
+![7 1](https://user-images.githubusercontent.com/62318676/86782569-6b366180-c089-11ea-8fd0-ccbb28e245ae.png
+
+
+
+
+
 
